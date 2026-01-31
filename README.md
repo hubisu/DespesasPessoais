@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # expenses
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# DespesasPessoais
+Projeto proveniente de estudos via cursos de desenvolvimento online.
+>>>>>>> e3a25cd7c4a3c481006216d5d3c2c27e7f590e8d
